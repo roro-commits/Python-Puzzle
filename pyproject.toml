@@ -1,0 +1,22 @@
+[project]
+name = "python-puzzle"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Rotimi Awoniran", email = "olarotimi@protonmail.com"},
+]
+dependencies = []
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
+
+[tool.ruff.lint]
+# On top of the defaults (`E4`, E7`, `E9`, and `F`), enable flake8-bugbear (`B`) and flake8-quotes (`Q`).
+select = ["E4", "E7", "E9", "F", "B", "Q", "ANN"]
+
+[tool.pdm.scripts]
+test = "python -m unittest discover"
