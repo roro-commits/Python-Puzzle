@@ -6,13 +6,11 @@ from typing import List
 def filter_strings_containing_a(input_strs: List[str]) -> List[str]:
     """Filter each words in the list to only return words that contains: 'a'"""
     for list_word in input_strs:
-        if "a" in list_word:
-            # input_strs_out.append(list_word)
-            pass
-        else:
+        if "a" not in list_word:
             input_strs.remove(list_word)
 
     return input_strs
+
 
 class Test_filter_strings_containing_a(unittest.TestCase):
     def setUp(self) -> None:
@@ -47,6 +45,7 @@ class Test_filter_strings_containing_a(unittest.TestCase):
         # Testing the output is of type List[str]
         self.assertIsInstance(self.valid_output, list)
         self.assertTrue(all(isinstance(item, str) for item in self.valid_output))
+
 
 if __name__ == "__main__":
     unittest.main()
